@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100b20">
+    <meta name="description" content="مِرْصاد الأمان الرقمي - منصة ذكية للتوعية بالتنمر الإلكتروني وحماية الخصوصية.">
+    <title>مِرْصاد الأمان الرقمي | MERSAD</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- شريط التنقل -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="brand">
+                <span class="brand-icon">🛡️</span>
+                <span>
+                    <strong>مِرْصاد</strong>
+                    <small>الأمان الرقمي</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">الرئيسية</a>
+                <a href="#awareness" class="nav-link">التوعية</a>
+                <a href="#detector" class="nav-link">كاشف التنمر</a>
+                <a href="#password" class="nav-link">كلمات المرور</a>
+                <a href="#fake-news" class="nav-link">الأخبار</a>
+                <a href="#quiz" class="nav-link">الاختبار</a>
+            </div>
+
+            <a href="#tools" class="nav-button">ابدأ الآن ↗</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- الصفحة الرئيسية -->
+        <section class="hero section" id="home">
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+                    <span class="eyebrow">
+                        <span class="pulse"></span>
+                        عالم رقمي أكثر أمانًا
+                    </span>
+
+                    <h1>
+                        كن واعيًا في
+                        <span class="gradient-text">عالمك الرقمي</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        مِرْصاد الأمان الرقمي منصة ذكية تهدف إلى مكافحة التنمر الإلكتروني،
+                        وحماية الخصوصية، ونشر الوعي الرقمي باستخدام تقنيات حديثة.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#tools" class="primary-button">اكتشف أدواتنا <span>←</span></a>
+                        <a href="#awareness" class="secondary-button">تعرّف على الأمان الرقمي</a>
+                    </div>
+
+                    <div class="hero-statistics">
+                        <div>
+                            <strong>🔐</strong>
+                            <span>حماية الخصوصية</span>
+                        </div>
+                        <div>
+                            <strong>💜</strong>
+                            <span>مواجهة التنمر</span>
+                        </div>
+                        <div>
+                            <strong>🧠</strong>
+                            <span>وعي رقمي</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+
+                    <div class="shield-card">
+                        <div class="shield-symbol">🛡️</div>
+                        <h2>MERSAD</h2>
+                        <p>حمايتك تبدأ بوعيك</p>
+                        <div class="security-line">
+                            <span></span>
+                        </div>
+                        <small>YOUR DIGITAL SAFETY</small>
+                    </div>
+
+                    <div class="floating-card floating-top">
+                        <span>🔒</span>
+                        <div>
+                            <strong>خصوصيتك أولًا</strong>
+                            <small>احمِ بياناتك</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-bottom">
+                        <span>💜</span>
+                        <div>
+                            <strong>بيئة آمنة</strong>
+                            <small>كن إيجابيًا</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- شريط المميزات -->
+        <section class="features-strip">
+            <div class="container features-grid">
+                <div>🛡️ <span>الأمان الرقمي</span></div>
+                <div>💬 <span>مكافحة التنمر</span></div>
+                <div>🔐 <span>حماية الحسابات</span></div>
+                <div>🧠 <span>الوعي بالذكاء الاصطناعي</span></div>
+            </div>
+        </section>
+
+        <!-- التوعية -->
+        <section class="section" id="awareness">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">اعرف أكثر</span>
+                    <h2>الأمان الرقمي يبدأ <span class="gradient-text">بالمعرفة</span></h2>
+                    <p>تعرف على أهم المخاطر الرقمية وكيفية التعامل معها.</p>
+                </div>
+
+                <div class="awareness-grid">
+
+                    <article class="info-card">
+                        <div class="info-icon purple">💬</div>
+                        <h3>التنمر الإلكتروني</h3>
+                        <p>استخدام الإنترنت لإيذاء الآخرين أو السخرية منهم أو تهديدهم.</p>
+                        <ul>
+                            <li>لا ترد على الإساءة بالمثل.</li>
+                            <li>احتفظ بالأدلة عند الحاجة.</li>
+                            <li>احظر الحساب المسيء وأبلغ عنه.</li>
+                        </ul>
+                    </article>
+
+                    <article class="info-card">
+                        <div class="info-icon blue">🔐</div>
+                        <h3>حماية الخصوصية</h3>
+                        <p>حافظ على بياناتك الشخصية ولا تشارك معلوماتك مع جهات غير موثوقة.</p>
+                        <ul>
+                            <li>لا تنشر عنوانك أو بياناتك الخاصة.</li>
+                            <li>راجع إعدادات الخصوصية.</li>
+                            <li>استخدم كلمات مرور قوية.</li>
+                        </ul>
+                    </article>
+
+                    <article class="info-card">
+                        <div class="info-icon pink">📰</div>
+                        <h3>الأخبار المضللة</h3>
+                        <p>قد تنتشر معلومات غير صحيحة على الإنترنت بهدف التضليل.</p>
+                        <ul>
+                            <li>تحقق من مصدر الخبر.</li>
+                            <li>قارن المعلومات بمصادر موثوقة.</li>
+                            <li>لا تنشر خبرًا قبل التأكد منه.</li>
+                        </ul>
+                    </article>
+
+                    <article class="info-card">
+                        <div class="info-icon orange">🤖</div>
+                        <h3>الذكاء الاصطناعي</h3>
+                        <p>تقنيات مفيدة تحتاج إلى استخدام واعٍ ومسؤول.</p>
+                        <ul>
+                            <li>لا تشارك بياناتك السرية.</li>
+                            <li>راجع المعلومات التي يقدمها.</li>
+                            <li>احترم حقوق الآخرين وخصوصيتهم.</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- الأدوات -->
+        <section class="section tools-section" id="tools">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">أدوات تفاعلية</span>
+                    <h2>اكتشف أدوات <span class="gradient-text">مِرْصاد</span></h2>
+                    <p>استخدم أدواتنا للتعرف على بعض مخاطر العالم الرقمي.</p>
+                </div>
+
+                <!-- كاشف التنمر -->
+                <div class="tool-panel" id="detector">
+                    <div class="tool-intro">
+                        <div class="tool-icon">💬</div>
+                        <div>
+                            <h3>كاشف التنمر الإلكتروني</h3>
+                            <p>اكتب عبارة ليتم فحصها مبدئيًا بحثًا عن كلمات مسيئة.</p>
+                        </div>
+                    </div>
+
+                    <label for="bullyText">اكتب النص هنا</label>
+                    <textarea id="bullyText" rows="4" placeholder="اكتب العبارة التي تريد فحصها..."></textarea>
+
+                    <button class="primary-button full-button" id="checkBullying">
+                        فحص النص الآن
+                    </button>
+
+                    <div class="result-box" id="bullyResult" aria-live="polite">
+                        <span class="result-icon">🔎</span>
+                        <p>ستظهر نتيجة الفحص هنا.</p>
+                    </div>
+
+                    <small class="note">
+                        ملاحظة: الفحص مبدئي ويعتمد على كلمات محددة، وقد لا يفهم السياق أو السخرية.
+                        لا تُدخل بيانات شخصية.
+                    </small>
+                </div>
+
+                <!-- كلمات المرور -->
+                <div class="tool-panel" id="password">
+                    <div class="tool-intro">
+                        <div class="tool-icon">🔐</div>
+                        <div>
+                            <h3>فاحص كلمات المرور</h3>
+                            <p>تعرف على بعض خصائص كلمة المرور وأنشئ اقتراحًا عشوائيًا.</p>
+                        </div>
+                    </div>
+
+                    <label for="passwordInput">كلمة المرور للفحص</label>
+
+                    <div class="password-field">
+                        <input type="password" id="passwordInput" placeholder="اكتب كلمة مرور تجريبية">
+                        <button type="button" id="togglePassword" aria-label="إظهار أو إخفاء كلمة المرور">👁️</button>
+                    </div>
+
+                    <div class="password-strength">
+                        <div class="strength-track">
+                            <span id="strengthBar"></span>
+                        </div>
+                        <p id="strengthText">لم يتم الفحص بعد</p>
+                    </div>
+
+                    <button class="secondary-button full-button" id="checkPassword">
+                        فحص كلمة المرور
+                    </button>
+
+                    <div class="generator-area">
+                        <h4>مولّد كلمات المرور</h4>
+                        <p>أنشئ اقتراحًا عشوائيًا لكلمة مرور.</p>
+
+                        <div class="generated-field">
+                            <input type="text" id="generatedPassword" readonly placeholder="ستظهر كلمة المرور هنا">
+                            <button type="button" id="copyPassword">نسخ</button>
+                        </div>
+
+                        <button class="primary-button full-button" id="generatePassword">
+                            ✨ إنشاء كلمة مرور
+                        </button>
+                        <p class="small-feedback" id="passwordFeedback" aria-live="polite"></p>
+                    </div>
+
+                    <small class="note">
+                        تتم المعالجة داخل المتصفح. لا تستخدم كلمة مرورك الحقيقية في هذه الأداة،
+                        ولا تحفظها أو تشاركها.
+                    </small>
+                </div>
+
+                <!-- الأخبار -->
+                <div class="tool-panel" id="fake-news">
+                    <div class="tool-intro">
+                        <div class="tool-icon">📰</div>
+                        <div>
+                            <h3>فاحص الوعي بالأخبار</h3>
+                            <p>راجع الخبر قبل تصديقه أو مشاركته.</p>
+                        </div>
+                    </div>
+
+                    <div class="news-checklist">
+                        <label><input type="checkbox" class="news-check"> هل مصدر الخبر معروف وموثوق؟</label>
+                        <label><input type="checkbox" class="news-check"> هل يوجد تاريخ واضح للنشر؟</label>
+                        <label><input type="checkbox" class="news-check"> هل توجد مصادر أخرى تؤكد الخبر؟</label>
+                        <label><input type="checkbox" class="news-check"> هل العنوان يعبر فعلًا عن المحتوى؟</label>
+                        <label><input type="checkbox" class="news-check"> هل الصور والسياق متوافقان مع الخبر؟</label>
+                    </div>
+
+                    <button class="primary-button full-button" id="checkNews">
+                        تقييم خطوات التحقق
+                    </button>
+
+                    <div class="result-box" id="newsResult" aria-live="polite">
+                        <span class="result-icon">🔍</span>
+                        <p>أجب عن الأسئلة ثم اضغط على التقييم.</p>
+                    </div>
+
+                    <small class="note">
+                        هذه الأداة تساعدك على مراجعة خطوات التحقق، ولا تثبت صحة الخبر أو كذبه تلقائيًا.
+                    </small>
+                </div>
+
+                <!-- الذكاء الاصطناعي -->
+                <div class="tool-panel ai-panel">
+                    <div class="tool-intro">
+                        <div class="tool-icon">🤖</div>
+                        <div>
+                            <h3>استخدم الذكاء الاصطناعي بوعي</h3>
+                            <p>تذكّر هذه القواعد عند التعامل مع أدوات الذكاء الاصطناعي.</p>
+                        </div>
+                    </div>
+
+                    <div class="ai-rules">
+                        <div><span>01</span> لا تشارك بياناتك الشخصية أو كلمات مرورك.</div>
+                        <div><span>02</span> تحقق من المعلومات المهمة من مصادر موثوقة.</div>
+                        <div><span>03</span> لا تستخدم التقنية للإساءة أو انتحال هوية الآخرين.</div>
+                        <div><span>04</span> احترم حقوق الملكية الفكرية والخصوصية.</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- نصائح -->
+        <section class="section tips-section">
+            <div class="container tips-content">
+                <div>
+                    <span class="section-tag">تذكّر دائمًا</span>
+                    <h2>خطوات بسيطة، <span class="gradient-text">حماية أكبر</span></h2>
+                    <p>اجعل الأمان الرقمي عادة يومية في استخدامك للإنترنت.</p>
+                </div>
+
+                <div class="tips-list">
+                    <div>✅ استخدم كلمات مرور مختلفة لحساباتك.</div>
+                    <div>✅ فعّل المصادقة الثنائية عندما تكون متاحة.</div>
+                    <div>✅ لا تفتح الروابط والملفات المشبوهة.</div>
+                    <div>✅ تعامل باحترام مع الآخرين عبر الإنترنت.</div>
+                    <div>✅ اطلب المساعدة من شخص موثوق عند التعرض للإساءة.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الاختبار -->
+        <section class="section quiz-section" id="quiz">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">اختبر معلوماتك</span>
+                    <h2>هل أنت <span class="gradient-text">واعي رقميًا؟</span></h2>
+                    <p>أجب عن الأسئلة واكتشف مدى معرفتك بالأمان الرقمي.</p>
+                </div>
+
+                <div class="quiz-card">
+                    <div class="quiz-top">
+                        <span id="questionNumber">السؤال 1 من 10</span>
+                        <span id="quizProgressText">10%</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <span id="quizProgress"></span>
+                    </div>
+
+                    <h3 id="questionText">جاري تحميل السؤال...</h3>
+
+                    <div class="answers" id="answers"></div>
+
+                    <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+
+                    <button class="primary-button full-button" id="nextQuestion" disabled>
+                        السؤال التالي ←
+                    </button>
+
+                    <div class="quiz-result hidden" id="quizResult">
+                        <div class="quiz-trophy">🏆</div>
+                        <h3>انتهى الاختبار!</h3>
+                        <p id="finalScore"></p>
+                        <p id="finalMessage"></p>
+                        <button class="primary-button" id="restartQuiz">إعادة الاختبار</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- رسالة ختامية -->
+        <section class="final-section">
+            <div class="container">
+                <div class="final-card">
+                    <div class="final-shield">🛡️</div>
+                    <h2>وعيك هو خط دفاعك الأول</h2>
+                    <p>كن إيجابيًا، احمِ خصوصيتك، واجعل العالم الرقمي مكانًا أفضل للجميع.</p>
+                    <a href="#home" class="primary-button">العودة إلى الأعلى ↑</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="brand">
+                <span class="brand-icon">🛡️</span>
+                <span>
+                    <strong>مِرْصاد</strong>
+                    <small>الأمان الرقمي</small>
+                </span>
+            </a>
+
+            <p>نرصد الإساءة، وننشر الوعي، ونحميك في العالم الرقمي.</p>
+
+            <span class="copyright">
+                © <span id="currentYear"></span> MERSAD - جميع الحقوق محفوظة
+            </span>
+        </div>
+    </footer>
+
+</body>
+</html>
