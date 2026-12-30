@@ -1217,3 +1217,22 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
 }
 .final-card a.primary-button { border-radius: 999px !important; padding: 13px 28px !important; }
 .answer-option { padding-inline: 22px; }
+
+/* MERSAD navigation: spacious, responsive, original purple palette */
+.header .navbar { position:relative; min-height:82px; gap:16px; }
+.header .nav-links { gap:8px; }
+.header .nav-link { font-size:18px; font-weight:800; line-height:1.6; padding:9px 12px; border-radius:14px!important; color:#e4d5fa; }
+.header .nav-link:hover,.header .nav-link.active { color:#f0b5ff; background:rgba(166,107,255,.15); }
+.header .brand strong { font-size:23px; }
+.header .brand small { font-size:13px; }
+@media(max-width:1100px) {
+ .header .navbar { min-height:74px; }
+ .header .menu-toggle { display:inline-flex; align-items:center; justify-content:center; width:46px; height:46px; font-size:26px; background:#291a40; border:1px solid #8755c5; }
+ .header .nav-button { display:none; }
+ .header .nav-links { display:none; position:absolute; top:calc(100% + 8px); right:0; left:0; flex-direction:column; align-items:stretch; gap:6px; padding:14px; max-height:75vh; overflow-y:auto; background:#1b1230; border:1px solid #674397; border-radius:20px; box-shadow:0 14px 35px #08041188; z-index:1001; }
+ .header .nav-links.show { display:flex; }
+ .header .nav-link { font-size:20px; padding:12px 18px; }
+}
+@media(min-width:1101px) and (max-width:1250px) {
+ .header .nav-link { font-size:16px; padding:8px; }
+}
