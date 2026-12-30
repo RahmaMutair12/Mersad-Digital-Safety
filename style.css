@@ -1204,3 +1204,9 @@ textarea, input { max-width: 100%; }
 .final-card .final-student-credit strong { color:#fff !important; font-size:clamp(13px,4.5vw,25px) !important; white-space:nowrap !important; text-shadow:0 0 12px rgba(232,121,249,.55); }
 .final-card .final-student-credit .credit-sparkle { color:#e879f9 !important; font-size:21px !important; top:8px !important; left:12px !important; }
 @media(max-width:420px) { .final-card .final-student-credit {padding:15px 8px !important;} }
+
+/* Pill-shaped buttons */
+button, .primary-button, .secondary-button, .nav-link, .tool-tab, .answer-btn, .menu-toggle, .full-button {
+  border-radius: 999px !important;
+}
+.menu-toggle { aspect-ratio:1; }
