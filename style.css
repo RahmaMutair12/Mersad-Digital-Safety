@@ -1189,3 +1189,18 @@ textarea, input { max-width: 100%; }
 .final-card .final-student-credit .credit-label { color:var(--pink); font-size:clamp(14px,3.8vw,19px); font-weight:800; }
 .final-card .final-student-credit strong { color:#fff; font-size:clamp(13px,4.2vw,25px); font-weight:900; white-space:nowrap; line-height:1.6; }
 .final-card .final-student-credit .credit-sparkle { position:absolute; left:10px; top:5px; color:var(--pink); font-size:15px; text-shadow:0 0 9px var(--pink); }
+
+/* Glowing signature */
+.final-card .final-student-credit {
+ width: min(100%, 500px) !important;
+ padding: 18px 30px !important;
+ margin: 26px auto 30px !important;
+ border: 2px solid #b77aff !important;
+ border-radius: 22px !important;
+ background: linear-gradient(135deg,#302044,#20142f) !important;
+ box-shadow: 0 0 0 5px rgba(166,107,255,.12), 0 0 28px rgba(166,107,255,.38), inset 0 0 18px rgba(232,121,249,.09) !important;
+}
+.final-card .final-student-credit .credit-label { color:#e9b9ff !important; font-size:clamp(14px,3.8vw,19px) !important; }
+.final-card .final-student-credit strong { color:#fff !important; font-size:clamp(13px,4.5vw,25px) !important; white-space:nowrap !important; text-shadow:0 0 12px rgba(232,121,249,.55); }
+.final-card .final-student-credit .credit-sparkle { color:#e879f9 !important; font-size:21px !important; top:8px !important; left:12px !important; }
+@media(max-width:420px) { .final-card .final-student-credit {padding:15px 8px !important;} }
