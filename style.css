@@ -1176,3 +1176,10 @@ textarea, input { max-width: 100%; }
 .final-card .final-student-credit { display:flex; flex-direction:column; align-items:center; gap:8px; width:fit-content; max-width:100%; margin:24px auto; padding:18px 28px; border:2px solid var(--purple); border-radius:18px; background:linear-gradient(120deg,rgba(124,58,237,.18),rgba(232,121,249,.08)); box-shadow:0 0 20px rgba(166,107,255,.2); }
 .final-card .final-student-credit span { color:var(--pink); font-size:16px; font-weight:700; }
 .final-card .final-student-credit strong { color:var(--text); font-size:clamp(21px,5vw,30px); font-weight:900; line-height:1.6; }
+
+/* Closing credit */
+.final-card .final-student-credit { position:relative; width:fit-content; max-width:100%; padding:12px 20px; margin:20px auto; gap:3px; border-radius:15px; background:linear-gradient(120deg,#27183f,#21132f); border:1px solid var(--purple); box-shadow:0 0 16px rgba(166,107,255,.28); }
+.final-card .final-student-credit .credit-label { color:var(--pink); font-size:14px; }
+.final-card .final-student-credit .credit-sparkle { position:absolute; top:7px; left:9px; color:var(--pink); font-size:18px; text-shadow:0 0 10px var(--pink); }
+.final-card .final-student-credit strong { color:var(--text); font-size:clamp(15px,4.1vw,24px); white-space:nowrap; line-height:1.7; }
+@media(max-width:360px){ .final-card .final-student-credit {padding:10px 12px;} .final-card .final-student-credit strong {font-size:14px;} }
