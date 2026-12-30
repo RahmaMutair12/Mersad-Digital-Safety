@@ -1210,3 +1210,10 @@ button, .primary-button, .secondary-button, .nav-link, .tool-tab, .answer-btn, .
   border-radius: 999px !important;
 }
 .menu-toggle { aspect-ratio:1; }
+
+/* Rounded interactive controls, including quiz answers */
+button, a.primary-button, .nav-button, .secondary-button, .answer-option, .generated-field button, .nav-link, .tool-tab {
+  border-radius: 999px !important;
+}
+.final-card a.primary-button { border-radius: 999px !important; padding: 13px 28px !important; }
+.answer-option { padding-inline: 22px; }
