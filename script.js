@@ -15,11 +15,16 @@ document.addEventListener("DOMContentLoaded", function () {
 
     menuToggle.addEventListener("click", function () {
         navLinks.classList.toggle("show");
+        const isOpen = navLinks.classList.contains("show");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute("aria-label", isOpen ? "إغلاق القائمة" : "فتح القائمة");
     });
 
     navItems.forEach(function (link) {
         link.addEventListener("click", function () {
             navLinks.classList.remove("show");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "فتح القائمة");
         });
     });
 
