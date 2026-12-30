@@ -1236,3 +1236,17 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
 @media(min-width:1101px) and (max-width:1250px) {
  .header .nav-link { font-size:16px; padding:8px; }
 }
+
+/* MERSAD hero and navigation */
+.mersad-art { overflow:visible; min-height:0; }
+.mersad-art img { width:100%; height:auto; display:block; filter:drop-shadow(0 12px 25px rgba(166,107,255,.18)); }
+.header .navbar { direction:ltr; }
+.header .brand { order:-2; direction:rtl; }
+.header .nav-links { direction:rtl; }
+.header .nav-button { order:2; }
+.header .menu-toggle { order:1; }
+.header .nav-link { font-size:19px; }
+@media(max-width:1100px) {
+.header .nav-links { direction:rtl; }
+.header .nav-link { font-size:19px; }
+}
