@@ -1404,3 +1404,13 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
  .header .mersad-nav .menu-toggle { order:2!important; margin:0!important; }
  .header .mersad-nav .nav-button { display:none!important; }
 }
+
+/* Phone header: brand separate, EN immediately beside menu */
+@media (max-width:600px) {
+ .header .mersad-nav {display:grid!important; grid-template-columns:minmax(0,1fr) auto auto!important; grid-template-rows:auto!important; align-items:center!important; gap:8px!important; direction:ltr!important;}
+ .header .mersad-nav .brand {grid-column:1!important; grid-row:1!important; justify-self:start!important;}
+ .header .mersad-nav .mersad-actions {grid-column:2!important; grid-row:1!important; margin:0!important; justify-self:end!important;}
+ .header .mersad-nav .menu-toggle {grid-column:3!important; grid-row:1!important; display:inline-flex!important; justify-self:end!important; margin:0!important;}
+ .header .mersad-nav .nav-button {display:none!important;}
+ .header .mersad-nav .nav-links {grid-column:1 / -1!important; grid-row:2!important;}
+}
