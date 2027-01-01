@@ -1395,3 +1395,12 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
  .header .mersad-nav .menu-toggle { order:3; }
  .header .mersad-nav .mersad-actions .nav-button { display:none !important; }
 }
+
+/* Phone: keep EN and hamburger together, away from brand */
+@media (max-width:600px) {
+ .header .mersad-nav { display:flex!important; flex-wrap:nowrap!important; justify-content:space-between!important; direction:ltr!important; }
+ .header .mersad-nav .brand { order:0!important; margin:0!important; }
+ .header .mersad-nav .mersad-actions { order:1!important; margin-left:auto!important; margin-right:0!important; display:flex!important; gap:8px!important; }
+ .header .mersad-nav .menu-toggle { order:2!important; margin:0!important; }
+ .header .mersad-nav .nav-button { display:none!important; }
+}
