@@ -1448,3 +1448,16 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
   .header .mersad-nav .menu-toggle {grid-column:3!important;grid-row:1!important;width:36px!important;height:36px!important;}
   #mersadLang {min-width:32px!important;min-height:34px!important;padding:4px!important;font-size:13px!important;}
 }
+
+/* Keep both actions visible on every screen, separate from the brand. */
+.header .mersad-nav .mersad-actions .nav-button {
+ display:inline-flex!important; background:linear-gradient(120deg,#7c3aed,#bd65ed)!important;
+ color:#fff!important; border:1px solid transparent!important;
+}
+.header .mersad-nav .mersad-actions #mersadLang {
+ background:#302047!important; color:#fff!important; border:1px solid #ae83f3!important;
+}
+@media(max-width:600px){
+ .header .mersad-nav .mersad-actions {gap:5px!important;}
+ .header .mersad-nav .mersad-actions .nav-button {font-size:12px!important;padding:6px 7px!important;}
+}
