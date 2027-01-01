@@ -1509,3 +1509,37 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
  .header .mersad-nav .nav-link {white-space:normal;text-align:center;}
  .awareness-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
 }
+
+/* Desktop and tablet: compact navigation; keep phone layout unchanged */
+@media (min-width: 601px) {
+ .header .mersad-nav {
+  display:grid!important; grid-template-columns:auto minmax(0,1fr) auto!important;
+  grid-template-rows:auto!important; align-items:center!important;
+  gap:12px!important; direction:ltr!important;
+ }
+ .header .mersad-nav .brand {grid-column:1!important;grid-row:1!important;}
+ .header .mersad-nav .nav-links {
+  grid-column:2!important;grid-row:1!important;display:flex!important;
+  flex-wrap:wrap!important;justify-content:center!important;align-items:center!important;
+  gap:6px 10px!important;width:auto!important;margin:0!important;direction:rtl!important;
+ }
+ .header .mersad-nav .nav-link {font-size:clamp(13px,1.15vw,17px)!important;padding:7px 8px!important;white-space:nowrap!important;}
+ .header .mersad-nav .mersad-actions {grid-column:3!important;grid-row:1!important;gap:8px!important;}
+ .header .mersad-nav .menu-toggle {display:none!important;}
+ .header .mersad-nav .brand strong {font-size:23px!important;}
+ .header .mersad-nav .brand small {font-size:13px!important;}
+ .header .mersad-nav .mersad-actions .header-start, #mersadLang {font-size:15px!important;padding:8px 12px!important;}
+ body {font-size:16px!important;}
+ .hero h1 {font-size:clamp(38px,4.6vw,64px)!important;}
+ .hero-description {font-size:clamp(17px,1.5vw,21px)!important;}
+ .section-heading h2,.tips-content h2,.final-card h2 {font-size:clamp(28px,3vw,42px)!important;}
+ .section-heading p,.tips-content p,.final-card p {font-size:18px!important;}
+ .info-card h3,.tool-intro h3,.quiz-card h3 {font-size:22px!important;}
+ .info-card p,.info-card li,.tool-intro p,.tool-panel label,.result-box p,.password-strength p,.generator-area p,.news-checklist label,.ai-rules div,.tips-list div,.quiz-top,.quiz-feedback {font-size:16px!important;}
+ .primary-button,.secondary-button,.full-button,.answer-option,.tool-tab,.generated-field button,.tool-panel input,.tool-panel textarea {font-size:16px!important;}
+}
+@media (min-width:601px) and (max-width:950px) {
+ .header .mersad-nav {grid-template-columns:auto auto!important;justify-content:space-between!important;}
+ .header .mersad-nav .nav-links {grid-column:1 / -1!important;grid-row:2!important;}
+ .header .mersad-nav .mersad-actions {grid-column:2!important;grid-row:1!important;}
+}
