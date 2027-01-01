@@ -1461,3 +1461,6 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
  .header .mersad-nav .mersad-actions {gap:5px!important;}
  .header .mersad-nav .mersad-actions .nav-button {font-size:12px!important;padding:6px 7px!important;}
 }
+
+/* Rounded start button only */
+.header .mersad-nav .mersad-actions .nav-button { border-radius:999px!important; }
