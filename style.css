@@ -1311,3 +1311,47 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
  .header .mersad-nav .menu-toggle {width:44px;height:44px;gap:5px;}
  .header .mersad-nav .menu-toggle span {width:22px;}
 }
+
+
+/* Clear navigation and independent sections on every screen */
+.header .mersad-nav {
+  display:flex !important; flex-wrap:wrap !important; align-items:center;
+  gap:10px 16px; padding:12px 0; direction:ltr;
+}
+.header .mersad-nav .brand { order:0; }
+.header .mersad-nav .mersad-actions { order:1; margin-inline-start:auto; }
+.header .mersad-nav .menu-toggle { display:none !important; }
+.header .mersad-nav .nav-links {
+  display:flex !important; position:static !important; order:2;
+  flex:1 0 100%; width:100%; max-height:none; overflow:visible;
+  flex-direction:row !important; flex-wrap:wrap; justify-content:center;
+  align-items:center; gap:8px; padding:8px 0 2px;
+  background:transparent; border:0; box-shadow:none;
+}
+.header .mersad-nav .nav-link {
+  display:inline-flex; align-items:center; justify-content:center;
+  font-size:clamp(15px,1.8vw,20px) !important; padding:8px 14px;
+  border:1px solid #674397; border-radius:14px !important;
+  background:#281a3d; color:#f3eaff; white-space:nowrap;
+}
+.header .mersad-nav .nav-link.active,
+.header .mersad-nav .nav-link:hover { background:#593483; color:white; }
+#awareness .awareness-grid { align-items:stretch; }
+#tools .tool-panel { margin-block:24px; }
+@media (max-width:1100px) {
+  .header .mersad-nav .nav-links {
+    display:grid !important; grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:9px; direction:rtl;
+  }
+  .header .mersad-nav .nav-link { white-space:normal; text-align:center; min-height:46px; }
+  .hero-grid { grid-template-columns:1fr !important; gap:24px; }
+  .hero-content { text-align:center; }
+  .hero-actions,.hero-statistics { justify-content:center; }
+  .mersad-art { max-width:620px; width:100%; margin-inline:auto; }
+  #awareness .awareness-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+}
+@media (max-width:600px) {
+  .header .mersad-nav .nav-links { grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; }
+  .header .mersad-nav .nav-link { font-size:15px !important; padding:7px; }
+  #awareness .awareness-grid { grid-template-columns:1fr; }
+}
