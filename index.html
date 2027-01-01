@@ -30,6 +30,16 @@ html body .header .mersad-nav .nav-link{display:flex!important;align-items:cente
 }
 @media screen and (min-width:601px) and (max-width:900px){html body .main-navbar .nav-menu a{font-size:clamp(10px,1.55vw,14px)!important;}}
 </style>
+<style id="readable-navigation">
+@media screen and (min-width:601px) {
+html body .header .mersad-nav .nav-links {display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;gap:6px!important;overflow-x:auto!important;overflow-y:hidden!important;max-width:100%!important;scrollbar-width:thin;}
+html body .header .mersad-nav .nav-links a {flex:0 0 auto!important;white-space:nowrap!important;font-family:'Cairo',sans-serif!important;font-size:15px!important;font-weight:600!important;line-height:1.6!important;padding:7px 9px!important;}
+}
+@media screen and (min-width:1200px) {
+html body .header .mersad-nav .nav-links {justify-content:space-between!important;gap:3px!important;}
+html body .header .mersad-nav .nav-links a {font-size:16px!important;padding:7px 6px!important;}
+}
+</style>
 </head>
 
 <body>
