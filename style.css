@@ -1560,3 +1560,32 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
 @media (min-width:601px) and (max-width:950px) {
  .header .mersad-nav .nav-links {justify-content:center!important;gap:4px 10px!important;}
 }
+
+/* Responsive polish: tablet, laptop and desktop. Phone rules untouched. */
+@media (min-width:601px) and (max-width:950px) {
+ .header .mersad-nav {padding-block:8px!important;gap:8px!important;}
+ .header .mersad-nav .nav-links {display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:5px!important;}
+ .header .mersad-nav .nav-link {font-size:13px!important;padding:6px 4px!important;text-align:center!important;white-space:normal!important;}
+ .hero h1 {font-size:36px!important;}
+ .hero-description {font-size:16px!important;}
+ .section-heading h2,.tips-content h2,.final-card h2 {font-size:28px!important;}
+}
+@media (min-width:951px) and (max-width:1199px) {
+ .header .mersad-nav {gap:8px!important;}
+ .header .mersad-nav .nav-links {gap:4px!important;flex-wrap:nowrap!important;}
+ .header .mersad-nav .nav-link {font-size:12px!important;padding:6px 4px!important;}
+ .header .mersad-nav .brand strong {font-size:19px!important;}
+ .header .mersad-nav .brand small {font-size:10px!important;}
+ .header .mersad-nav .mersad-actions .header-start,#mersadLang {font-size:12px!important;padding:7px 9px!important;}
+ .hero h1 {font-size:42px!important;}
+ .hero-description {font-size:17px!important;}
+ .section-heading h2,.tips-content h2,.final-card h2 {font-size:32px!important;}
+}
+@media (min-width:1200px) {
+ .header .mersad-nav .nav-links {gap:8px!important;flex-wrap:nowrap!important;}
+ .header .mersad-nav .nav-link {font-size:15px!important;padding:7px 6px!important;}
+ .hero h1 {font-size:clamp(46px,4vw,60px)!important;}
+ .hero-description {font-size:19px!important;}
+ .section-heading h2,.tips-content h2,.final-card h2 {font-size:clamp(34px,2.7vw,42px)!important;}
+ .info-card p,.info-card li,.tool-intro p,.tool-panel label,.result-box p,.tips-list div {font-size:16px!important;}
+}
