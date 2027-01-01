@@ -1355,3 +1355,24 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
   .header .mersad-nav .nav-link { font-size:15px !important; padding:7px; }
   #awareness .awareness-grid { grid-template-columns:1fr; }
 }
+
+/* Phone only: menu beside language, hide start button */
+@media (max-width: 767px) {
+ .header .mersad-nav { flex-wrap:nowrap !important; gap:8px; }
+ .header .mersad-nav .mersad-actions { margin-inline-start:auto; }
+ .header .mersad-actions .nav-button { display:none !important; }
+ .header .mersad-nav .menu-toggle {
+  display:inline-flex !important; order:4; flex-shrink:0;
+  width:44px; height:44px;
+ }
+ .header .mersad-nav .nav-links {
+  display:none !important; position:absolute !important;
+  top:calc(100% + 4px); left:0; right:0; width:100%;
+  max-height:70vh; overflow:auto; padding:12px;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  background:#1b1230; border:1px solid #674397; border-radius:18px;
+  box-shadow:0 12px 30px #08041188; z-index:1001;
+ }
+ .header .mersad-nav .nav-links.show { display:grid !important; }
+ .header .mersad-nav .nav-link { white-space:normal; }
+}
