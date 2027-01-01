@@ -1589,3 +1589,13 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
  .section-heading h2,.tips-content h2,.final-card h2 {font-size:clamp(34px,2.7vw,42px)!important;}
  .info-card p,.info-card li,.tool-intro p,.tool-panel label,.result-box p,.tips-list div {font-size:16px!important;}
 }
+
+/* Tablet and larger: all six sections in ONE horizontal row */
+@media (min-width:601px) {
+ .header .mersad-nav {display:grid!important;grid-template-columns:1fr auto!important;gap:6px 10px!important;}
+ .header .mersad-nav .brand {grid-column:1!important;grid-row:1!important;}
+ .header .mersad-nav .mersad-actions {grid-column:2!important;grid-row:1!important;}
+ .header .mersad-nav .nav-links {grid-column:1 / -1!important;grid-row:2!important;display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:6px!important;width:100%!important;direction:rtl!important;}
+ .header .mersad-nav .nav-link {font-size:clamp(11px,1.45vw,16px)!important;padding:6px 2px!important;white-space:nowrap!important;min-width:0!important;text-align:center!important;}
+ .header .mersad-nav .menu-toggle {display:none!important;}
+}
