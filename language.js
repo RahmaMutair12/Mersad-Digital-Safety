@@ -25,7 +25,7 @@ function translate(root){
  let a=attrs.get(el)||{};for(let k of ['placeholder','aria-label']){if(!el.hasAttribute(k))continue;if(!(k in a))a[k]=el.getAttribute(k);let v=lang==='en'?(dictionary[a[k]]||a[k]):a[k];if(el.getAttribute(k)!==v)el.setAttribute(k,v);}attrs.set(el,a);
  });
 }
-function apply(){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';button.textContent=lang==='ar'?'EN':'AR';button.setAttribute('aria-label',lang==='ar'?'Switch to English':'التبديل للعربية');translate(document.body);}
+function apply(){document.querySelector('.brand strong').textContent=lang==='en'?'MERSAD':'مِرْصاد';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';button.textContent=lang==='ar'?'EN':'AR';button.setAttribute('aria-label',lang==='ar'?'Switch to English':'التبديل للعربية');translate(document.body);}
 button.addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';try{localStorage.setItem('mersad-language',lang)}catch(e){}apply();});
 apply();
 let pending=false;new MutationObserver(()=>{if(pending)return;pending=true;queueMicrotask(()=>{pending=false;translate(document.body);});}).observe(document.body,{childList:true,subtree:true,characterData:true});
