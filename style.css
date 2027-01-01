@@ -1414,3 +1414,37 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
  .header .mersad-nav .nav-button {display:none!important;}
  .header .mersad-nav .nav-links {grid-column:1 / -1!important; grid-row:2!important;}
 }
+
+/* Header: independent actions on the right, brand on the left */
+.header .mersad-nav {direction:ltr!important;}
+.header .mersad-nav .brand {justify-self:start; margin:0!important;}
+.header .mersad-nav .mersad-actions {
+  direction:ltr!important; margin:0 0 0 auto!important;
+  display:flex!important; align-items:center; gap:12px!important;
+}
+.header .mersad-actions .nav-button {
+  display:inline-flex!important; align-items:center; justify-content:center;
+  background:linear-gradient(120deg,#a855f7,#db56c6)!important;
+  color:#fff!important; border:1px solid #e9a4ff!important;
+  border-radius:14px!important; padding:10px 20px!important;
+  font-weight:700; box-shadow:0 4px 16px #a855f744;
+}
+#mersadLang {
+  background:linear-gradient(135deg,#126b9d,#2352b0)!important;
+  color:#fff!important; border:1px solid #6ecbff!important;
+  border-radius:12px!important; font-weight:700!important;
+}
+@media(min-width:601px){
+  .header .mersad-nav {display:flex!important; flex-wrap:wrap!important;}
+  .header .mersad-nav .brand {order:0!important;}
+  .header .mersad-nav .mersad-actions {order:1!important;}
+  .header .mersad-nav .nav-links {order:2!important;}
+}
+@media(max-width:600px){
+  .header .mersad-nav {display:grid!important;grid-template-columns:auto 1fr auto!important;gap:6px!important;}
+  .header .mersad-nav .brand {grid-column:1!important;grid-row:1!important;}
+  .header .mersad-nav .mersad-actions {grid-column:2!important;grid-row:1!important;justify-self:end!important;gap:5px!important;}
+  .header .mersad-actions .nav-button {padding:6px 8px!important;font-size:13px!important;}
+  .header .mersad-nav .menu-toggle {grid-column:3!important;grid-row:1!important;width:36px!important;height:36px!important;}
+  #mersadLang {min-width:32px!important;min-height:34px!important;padding:4px!important;font-size:13px!important;}
+}
