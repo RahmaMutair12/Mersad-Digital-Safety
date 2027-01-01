@@ -1464,3 +1464,21 @@ button, a.primary-button, .nav-button, .secondary-button, .answer-option, .gener
 
 /* Rounded start button only */
 .header .mersad-nav .mersad-actions .nav-button { border-radius:999px!important; }
+
+/* Match the hero's Discover tools button */
+.header .mersad-nav .mersad-actions .header-start {
+ display:inline-flex!important;
+ border-radius:999px!important;
+ background:linear-gradient(120deg,#7c3aed,#bd65ed)!important;
+ color:white!important;
+ border:none!important;
+ padding:11px 21px!important;
+ font-weight:800!important;
+ align-items:center!important;
+ justify-content:center!important;
+ gap:10px!important;
+ white-space:nowrap!important;
+}
+@media(max-width:600px){
+ .header .mersad-nav .mersad-actions .header-start {padding:7px 10px!important;font-size:12px!important;}
+}
